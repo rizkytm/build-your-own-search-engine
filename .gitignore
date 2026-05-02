@@ -78,6 +78,9 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# Precomputed embeddings (large binary, regenerate with notebook)
+embeddings.bin
+
 # IPython
 profile_default/
 ipython_config.py

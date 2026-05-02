@@ -1,6 +1,6 @@
 # Build Your Own Search Engine
 
-Code for the "Build Your Own Search Engine" workshop
+Code for the "Build Your Own Search Engine" workshop — with inline explanations added to `notebook.ipynb` for each code section.
 
 Video: https://www.youtube.com/watch?v=nMrGK5QgPVE
 
@@ -49,7 +49,7 @@ In the workshop, we'll use Github Codespaces, but you can use any env
 We need to install the following libraries:
 
 ```bash
-pip install requests pandas scikit-learn jupyter
+pip install requests pandas scikit-learn jupyter transformers tqdm torch
 ```
 
 Start jupyter:
